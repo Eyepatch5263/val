@@ -19,6 +19,7 @@ export interface Scene {
     id: string;
     chapter?: string;
     chapterTitle?: string;
+    image?: string;
     dialogues: DialogueLine[];
     choices?: Choice[];
     emotion: EmotionalState;

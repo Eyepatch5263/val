@@ -127,6 +127,7 @@ export default function ValentineStory() {
                   <ChapterTitle
                     chapter={currentScene.chapter}
                     title={currentScene.chapterTitle}
+                    image={currentScene.image}
                     show={!!currentScene.chapter}
                   />
 

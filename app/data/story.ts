@@ -6,6 +6,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'intro-1',
         chapter: 'Prologue',
         chapterTitle: 'The Beginning',
+        image: '/images/prologue.png',
         dialogues: [
             { id: 'd1', text: 'Hey... can I tell you something?', delay: 0 },
             { id: 'd2', text: "I've been wanting to share this with you for a while…", delay: 2000 },
@@ -32,6 +33,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'journey-cafe',
         chapter: 'Chapter 1',
         chapterTitle: 'The Little Things',
+        image: '/images/cafe.png',
         dialogues: [
             { id: 'd1', text: 'Remember that time we grabbed tea together? ☕', delay: 0 },
             { id: 'd2', text: 'I remember trying not to stare...', delay: 2000 },
@@ -48,6 +50,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'journey-night',
         chapter: 'Chapter 2',
         chapterTitle: 'Late Night Thoughts',
+        image: '/images/night.png',
         dialogues: [
             { id: 'd1', text: 'And those late night conversations... ', delay: 0 },
             { id: 'd2', text: 'When the world was quiet, but we kept talking.', delay: 2000 },
@@ -64,6 +67,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'journey-lights',
         chapter: 'Chapter 3',
         chapterTitle: 'Walking Together',
+        image: '/images/lights.png',
         dialogues: [
             { id: 'd1', text: 'I imagine us walking under the city lights... ', delay: 0 },
             { id: 'd2', text: 'Your hand in mine.', delay: 2000 },
@@ -80,6 +84,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'first-question',
         chapter: 'Chapter 4',
         chapterTitle: 'A Question',
+        image: '/images/chapter_rose.png',
         dialogues: [
             { id: 'd1', text: "So I have to ask you something...", delay: 0 },
             { id: 'd2', text: 'Something I should have asked earlier.', delay: 2000 },
@@ -98,6 +103,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'doubt-1',
         chapter: 'Interlude',
         chapterTitle: 'Doubt',
+        image: '/images/doubt.png',
         dialogues: [
             { id: 'd1', text: 'Oh...', delay: 0 },
             { id: 'd2', text: 'Maybe I moved too fast.', delay: 1500 },
@@ -124,6 +130,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'memory-1',
         chapter: 'Memory',
         chapterTitle: 'The First Smile',
+        image: '/images/chapter_memory.png',
         dialogues: [
             { id: 'd1', text: 'I remember the first time you smiled at me...', delay: 0 },
             { id: 'd2', text: 'It felt like the whole room lit up.', delay: 2000 },
@@ -139,6 +146,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'second-question',
         chapter: 'Chapter 5',
         chapterTitle: 'Still Hoping',
+        image: '/images/night.png',
         dialogues: [
             { id: 'd1', text: "I don't want to pressure you...", delay: 0 },
             { id: 'd2', text: 'But I have to know.', delay: 1500 },
@@ -157,6 +165,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'doubt-2',
         chapter: 'Interlude',
         chapterTitle: 'Waiting',
+        image: '/images/doubt.png',
         dialogues: [
             { id: 'd1', text: 'I understand...', delay: 0 },
             { id: 'd2', text: "Some things take time.", delay: 1500 },
@@ -183,6 +192,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'memory-2',
         chapter: 'Memory',
         chapterTitle: 'The Little Details',
+        image: '/images/chapter_memory.png',
         dialogues: [
             { id: 'd1', text: "It's the little things about you...", delay: 0 },
             { id: 'd2', text: 'The way you tilt your head when you think.', delay: 2000 },
@@ -199,6 +209,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'third-question',
         chapter: 'Chapter 6',
         chapterTitle: 'One More Time',
+        image: '/images/lights.png',
         dialogues: [
             { id: 'd1', text: "I promise I won't ask forever...", delay: 0 },
             { id: 'd2', text: 'But before I give up...', delay: 1500 },
@@ -217,6 +228,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'doubt-3',
         chapter: 'Interlude',
         chapterTitle: 'Hope',
+        image: '/images/doubt.png',
         dialogues: [
             { id: 'd1', text: "That's okay...", delay: 0 },
             { id: 'd2', text: "I appreciate your honesty.", delay: 1500 },
@@ -232,6 +244,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'memory-3',
         chapter: 'Memory',
         chapterTitle: 'The Dream',
+        image: '/images/chapter_memory.png',
         dialogues: [
             { id: 'd1', text: "Sometimes I imagine our future...", delay: 0 },
             { id: 'd2', text: 'Lazy Sunday mornings.', delay: 2000 },
@@ -249,6 +262,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'hope-grows',
         chapter: 'Chapter 7',
         chapterTitle: 'A New Beginning',
+        image: '/images/prologue.png',
         dialogues: [
             { id: 'd1', text: 'Wait... really?', delay: 0 },
             { id: 'd2', text: "You're willing to give this a chance?", delay: 1500 },
@@ -276,6 +290,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'final-question',
         chapter: 'The Question',
         chapterTitle: '💕',
+        image: '/images/night.png',
         dialogues: [
             { id: 'd1', text: '*takes a deep breath*', delay: 0 },
             { id: 'd2', text: "After everything I've shared...", delay: 2000 },
@@ -304,6 +319,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'final-doubt',
         chapter: 'Not Yet...',
         chapterTitle: 'But Maybe Someday',
+        image: '/images/doubt.png',
         dialogues: [
             { id: 'd1', text: "I understand...", delay: 0 },
             { id: 'd2', text: "This isn't a goodbye.", delay: 1500 },
@@ -346,6 +362,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'gentle-ending',
         chapter: 'To Be Continued...',
         chapterTitle: '💭',
+        image: '/images/prologue.png',
         dialogues: [
             { id: 'd1', text: "Thank you for reading my story.", delay: 0 },
             { id: 'd2', text: "Even if the answer isn't yes today...", delay: 2000 },
@@ -363,6 +380,7 @@ export const storyScenes: Record<string, Scene> = {
         id: 'celebration',
         chapter: 'Happy Ending',
         chapterTitle: 'Our Story Begins',
+        image: '/images/celebration.png',
         dialogues: [
             { id: 'd1', text: 'YES!', delay: 0 },
             { id: 'd2', text: "You just made me the happiest person alive!", delay: 1500 },
