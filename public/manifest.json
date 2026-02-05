@@ -1,0 +1,19 @@
+{
+  "name": "A Story Written Just For You",
+  "short_name": "Valentine Story",
+  "description": "An interactive romantic journey leading to a special question",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#2A1B3D",
+  "theme_color": "#FF6B9D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/heart-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["entertainment", "lifestyle"]
+}
