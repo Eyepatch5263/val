@@ -33,7 +33,7 @@ export const storyScenes: Record<string, Scene> = {
         chapter: 'Chapter 1',
         chapterTitle: 'The Little Things',
         dialogues: [
-            { id: 'd1', text: 'Remember that time we grabbed coffee together? ☕', delay: 0 },
+            { id: 'd1', text: 'Remember that time we grabbed tea together? ☕', delay: 0 },
             { id: 'd2', text: 'I remember trying not to stare...', delay: 2000 },
             { id: 'd3', text: 'The way you laughed at something silly I said.', delay: 4000 },
             { id: 'd4', text: 'That moment stayed with me.', delay: 6000 },
