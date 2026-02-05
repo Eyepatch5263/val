@@ -59,7 +59,7 @@ const backgroundColors: Record<BackgroundType, string> = {
     rain: 'bg-slate-800',
     lights: 'bg-indigo-950',
     celebration: 'bg-rose-900',
-    memory: 'bg-rose-50',
+    memory: 'bg-slate-700',
 };
 
 export default function AnimatedBackground({ type }: AnimatedBackgroundProps) {

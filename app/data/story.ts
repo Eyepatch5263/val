@@ -20,7 +20,7 @@ export const storyScenes: Record<string, Scene> = {
         dialogues: [
             { id: 'd1', text: "It's a little story.", delay: 0 },
             { id: 'd2', text: 'A story about us.', delay: 1500 },
-            { id: 'd3', text: 'Well... about how I see us. ✨', delay: 3000 },
+            { id: 'd3', text: 'Well... about how I see us.', delay: 3000 },
         ],
         emotion: 'hopeful',
         background: 'evening',
